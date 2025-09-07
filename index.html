@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fruits</title>
+</head>
+<body>
+    <script>
+    function print(msg) {
+      document.getElementById("output").innerHTML += msg + "<br>";
+    }
+    // Creating an array called fruits with at least 4 fruit names
+    let fruits = ["Apple", "Banana", "Mango", "Orange"];
+    console.log("Initial fruits array:", fruits);
+    print("Initial fruits array: " + fruits);
+    // Displaying the first and last fruit
+    console.log("First fruit:", fruits[0]);
+    console.log("Last fruit:", fruits[fruits.length - 1]);
+    print("First fruit: " + fruits[0]);
+    print("Last fruit: " + fruits[fruits.length - 1]);
+    // Using push() to add two more fruits (one at a time)
+    fruits.push("Grapes");
+    console.log("After adding Grapes:", fruits);
+    print("After adding Grapes: " + fruits);
+    fruits.push("Pineapple");
+    console.log("After adding Pineapple:", fruits);
+    print("After adding Pineapple: " + fruits);
+  </script>
+</body>
+</html>
